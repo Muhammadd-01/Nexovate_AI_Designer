@@ -1,0 +1,250 @@
+{
+    "brand_identity": {
+        "name": "Nexovate",
+        "industry": "AI & Technology Solutions",
+        "positioning": "Premium AI services for modern businesses",
+        "tagline": "Intelligence. Innovation. Impact.",
+        "website": "https://nexovate.com"
+    },
+    "tone_rules": {
+        "primary_tones": [
+            "tech-forward",
+            "confident",
+            "premium",
+            "innovative"
+        ],
+        "secondary_tones": [
+            "approachable",
+            "expert",
+            "trustworthy"
+        ],
+        "avoid_tones": [
+            "casual slang",
+            "overly salesy",
+            "unprofessional humor",
+            "desperate"
+        ],
+        "voice_examples": {
+            "good": [
+                "Transform your business with intelligent automation",
+                "AI that works as hard as you do",
+                "The future of customer engagement is here",
+                "Elevate your operations with precision AI"
+            ],
+            "bad": [
+                "Hey! Wanna try some cool AI stuff?",
+                "CRAZY DEALS on AI services!!!",
+                "You won't BELIEVE what this AI can do",
+                "Buy now before it's too late!!!"
+            ]
+        }
+    },
+    "visual_rules": {
+        "primary_colors": {
+            "deep_black": "#0A0A0A",
+            "navy_blue": "#1E3A5F",
+            "electric_cyan": "#00B4D8"
+        },
+        "accent_colors": {
+            "light_cyan": "#90E0EF",
+            "pure_white": "#FFFFFF",
+            "silver_gray": "#E5E5E5"
+        },
+        "forbidden_colors": [
+            "neon pink",
+            "bright yellow",
+            "candy red",
+            "lime green",
+            "orange"
+        ],
+        "gradients": {
+            "primary": "linear-gradient(135deg, #0A0A0A 0%, #1E3A5F 100%)",
+            "accent": "linear-gradient(90deg, #00B4D8 0%, #90E0EF 100%)"
+        },
+        "typography": {
+            "headings": [
+                "Inter Bold",
+                "Poppins Bold",
+                "Plus Jakarta Sans Bold"
+            ],
+            "body": [
+                "Inter Regular",
+                "Open Sans",
+                "Plus Jakarta Sans"
+            ],
+            "avoid": [
+                "Comic Sans",
+                "Papyrus",
+                "Brush Script",
+                "Impact"
+            ]
+        },
+        "imagery_style": [
+            "Clean, minimal tech aesthetics",
+            "Abstract AI visualizations with neural network motifs",
+            "Professional corporate photography",
+            "Geometric patterns and data flow graphics",
+            "Dark mode interfaces with glowing accents",
+            "Holographic and futuristic elements"
+        ],
+        "forbidden_imagery": [
+            "Stock photo clichés (handshakes, generic office)",
+            "Clip art",
+            "Low-quality images",
+            "Busy, cluttered compositions",
+            "Outdated tech imagery (floppy disks, old computers)"
+        ]
+    },
+    "target_industries": [
+        {
+            "name": "Real Estate",
+            "pain_points": [
+                "slow lead response",
+                "24/7 availability",
+                "lead qualification"
+            ],
+            "messaging_focus": [
+                "instant response",
+                "never miss a lead",
+                "automated follow-ups"
+            ]
+        },
+        {
+            "name": "Healthcare",
+            "pain_points": [
+                "appointment scheduling",
+                "patient queries",
+                "staff workload"
+            ],
+            "messaging_focus": [
+                "patient care",
+                "efficiency",
+                "HIPAA compliance"
+            ]
+        },
+        {
+            "name": "E-commerce",
+            "pain_points": [
+                "customer support volume",
+                "cart abandonment",
+                "product discovery"
+            ],
+            "messaging_focus": [
+                "conversion rates",
+                "customer satisfaction",
+                "24/7 support"
+            ]
+        },
+        {
+            "name": "Finance",
+            "pain_points": [
+                "compliance",
+                "customer onboarding",
+                "fraud detection"
+            ],
+            "messaging_focus": [
+                "security",
+                "automation",
+                "accuracy"
+            ]
+        },
+        {
+            "name": "Education",
+            "pain_points": [
+                "student engagement",
+                "administrative burden",
+                "personalized learning"
+            ],
+            "messaging_focus": [
+                "learning outcomes",
+                "efficiency",
+                "accessibility"
+            ]
+        }
+    ],
+    "services": [
+        {
+            "name": "AI Chatbot",
+            "key_features": [
+                "24/7 availability",
+                "instant responses",
+                "lead qualification",
+                "appointment booking"
+            ],
+            "usp": "Never miss a lead again"
+        },
+        {
+            "name": "AI Automation",
+            "key_features": [
+                "workflow automation",
+                "data processing",
+                "integration",
+                "efficiency"
+            ],
+            "usp": "Work smarter, not harder"
+        },
+        {
+            "name": "AI Analytics",
+            "key_features": [
+                "insights",
+                "predictions",
+                "reporting",
+                "optimization"
+            ],
+            "usp": "Data-driven decisions made simple"
+        }
+    ],
+    "forbidden_content": [
+        "Political statements or affiliations",
+        "Religious references or imagery",
+        "Competitor mentions or comparisons",
+        "Unverified claims or statistics",
+        "Controversial topics",
+        "Offensive or discriminatory content",
+        "Misleading information about AI capabilities"
+    ],
+    "hashtag_rules": {
+        "always_include": [
+            "#Nexovate"
+        ],
+        "category_tags": {
+            "ai": [
+                "#AI",
+                "#ArtificialIntelligence",
+                "#MachineLearning"
+            ],
+            "business": [
+                "#BusinessAutomation",
+                "#DigitalTransformation",
+                "#FutureOfWork"
+            ],
+            "tech": [
+                "#TechInnovation",
+                "#AITechnology",
+                "#SmartBusiness"
+            ]
+        },
+        "max_hashtags": {
+            "instagram": 15,
+            "facebook": 5,
+            "twitter": 3
+        }
+    },
+    "cta_templates": {
+        "soft": [
+            "Learn more at the link in bio",
+            "Discover what's possible",
+            "See how it works"
+        ],
+        "medium": [
+            "Ready to transform your business?",
+            "Start your AI journey today",
+            "Book a free consultation"
+        ],
+        "strong": [
+            "DM us 'AI' for instant access",
+            "Limited spots available - act now",
+            "Don't let your competitors get ahead"
+        ]
+    }
+}
